@@ -4,30 +4,30 @@
 
 SpecStream, the live web data engine.
 
-The 10,000 largest US based motor carriers on the FMCSA register that are companies or public bodies, ranked by power units, with USDOT and MC docket number, city and state, power units and drivers, cargo carried, operation (interstate or intrastate, for hire or private fleet), a hazardous materials flag, roadside inspections, vehicle and driver out of service orders and crashes of the last 24 months, and the FMCSA SAFER record for each. Together they run 3,162,846 power units and 3,034,437 drivers. Fleet telematics, fuel card, insurance, factoring, equipment, tire and freight brokerage teams use it to size and rank every fleet worth a sales call.
+The 10,000 largest US based motor carriers on the FMCSA register that are companies or public bodies, ranked by power units, with USDOT and MC docket number, city and state, power units and drivers, cargo carried, operation (interstate or intrastate, for hire or private fleet), a hazardous materials flag, roadside inspections, vehicle and driver out of service orders and crashes of the last 24 months, and the FMCSA SAFER record for each. Together they run 3,167,013 power units and 3,038,998 drivers. Fleet telematics, fuel card, insurance, factoring, equipment, tire and freight brokerage teams use it to size and rank every fleet worth a sales call.
 
 ## In numbers
 
 | | |
 |---|---|
 | Carriers | 10,000 |
-| Power units | 3,162,846 |
-| Drivers | 3,034,437 |
+| Power units | 3,167,013 |
+| Drivers | 3,038,998 |
 | Median fleet | 124 power units (smallest 70) |
 | States, DC and territories | 53 |
 | Cities | 3,099 |
-| Roadside inspections, 24 months | 1,660,012 |
-| Crashes, 24 months | 93,286 |
+| Roadside inspections, 24 months | 1,658,764 |
+| Crashes, 24 months | 93,224 |
 
 ## What the data shows
 
 * The top 10 fleets run 14.2% of the power units here: Federal Express Corporation 138,481; United Parcel Service Inc 112,321; Penske Truck Leasing Co LP 38,075; First Student Inc 34,955; J B Hunt Transport Inc 25,280.
-* By power units the leading states are TX 9.1%; TN 7.2%; GA 6.9%; IL 6.8%; PA 6.3%.
-* 83.9% operate interstate; 58.7% haul for hire and 56.5% run a private fleet for their own goods (some do both).
-* 2,941 carriers carry the FMCSA hazardous materials flag and run 41.9% of the power units.
+* By power units the leading states are TX 9.2%; TN 7.2%; GA 6.9%; IL 6.8%; PA 6.3%.
+* 83.9% operate interstate; 58.6% haul for hire and 56.6% run a private fleet for their own goods (some do both).
+* 2,943 carriers carry the FMCSA hazardous materials flag and run 41.9% of the power units.
 * The 10,000 fleets logged 2.9 crashes per 100 power units in 24 months.
-* Of 4,682 carriers with 50 or more inspections, the median vehicle out of service rate is 10.2%; 102 sit at 30% or more, a ready list for safety, maintenance and insurance sellers.
-* Most carried cargo: General freight 5,494; Building materials 4,286; Machinery and large objects 3,487; Liquids and gases 2,224.
+* Of 4,674 carriers with 50 or more inspections, the median vehicle out of service rate is 10.2%; 102 sit at 30% or more, a ready list for safety, maintenance and insurance sellers.
+* Most carried cargo: General freight 5,490; Building materials 4,282; Machinery and large objects 3,483; Liquids and gases 2,223.
 
 ## Columns
 
