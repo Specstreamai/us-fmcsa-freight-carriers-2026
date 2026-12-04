@@ -56,3 +56,13 @@ The 10,000 largest US based motor carriers on the FMCSA register that are compan
 FMCSA census and SAFER data, a US government work. Street address, ZIP, phone and email are left out, and every row is a company or public body (sole proprietors are left out). This sample is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
 
 Also on Hugging Face: https://huggingface.co/datasets/SpecStreamAI/us-fmcsa-freight-carriers-2026 and Kaggle: https://www.kaggle.com/datasets/specstream/us-fmcsa-freight-carriers-2026
+
+## Related data and plans
+
+* New carriers every week: [carriers monitor](https://specstream.ai/carriers-monitor)
+* Open samples with DOIs: [global freight and logistics companies](https://zenodo.org/records/24810784) and [US WARN notices 2025 to 2026](https://zenodo.org/records/24814065)
+* API reference, quickstarts and the MCP server: [specstream.ai/docs](https://specstream.ai/docs)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
